@@ -27,7 +27,7 @@ dependencies = [
 
 
 [project.urls]
-repository = "https://github.com/FAIRmat-NFDI/nomad-distro-template"
+repository = "https://github.com/flexi23/nomad-oasis-distro-tut"
 
 [project.optional-dependencies]
 plugins = [
